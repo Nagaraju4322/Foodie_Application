@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Delivery Application</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="https://t3.ftcdn.net/jpg/02/41/30/72/360_F_241307210_MjjaJC3SJy2zJZ6B7bKGMRsKQbdwRSze.jpg"
+    />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="head-container">
+        <div class="logo">🍔 Foodie Rover</div>
+        <div class="location"><span>Delivery To: Bengaluru, 560076</span></div>
+        <div class="search">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Search for restaurants  or dishes"
+          />
+        </div>
+        <div class="user-action">
+          <a href="#" class="cart-icon">
+            🛒
+            <span class="cart-count">3</span>
+          </a>
+        </div>
+        <div class="login">
+          <div class="icon">
+            👤
+            <a href="login.html">Login</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <h1>Delicious Food Items And Fast Delivery</h1>
+        <p>
+          Order from your Favorite Restaurants and get some delicious food Which
+          you want 😋
+        </p>
+        <a href="#" class="order-button">Order Now</a>
+      </div>
+    </section>
+
+    <!-- Popular Items Section --------------------------------------------------------------------------------------------------------------- -->
+    <section class="popular-section" id="fooditems">
+      <h2>Menu Items</h2>
+      <div class="items">
+        <!-- Item 1 -->
+        <div class="item-card">
+          <img
+            src="https://www.simplyrecipes.com/thmb/KRw_r32s4gQeOX-d07NWY1OlOFk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Simply-Recipes-Homemade-Pizza-Dough-Lead-Shot-1c-c2b1885d27d4481c9cfe6f6286a64342.jpg"
+            alt="Pizza"
+            class="images"
+          />
+          <h3>Delicious Pizza</h3>
+          <p>⭐️⭐️⭐️⭐️☆</p>
+          <p>Price ₹250</p>
+          <br />
+        </div>
+
+        <!-- Item 2 -->
+        <div class="item-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1d_GL2C5tE1UWerwP7pRdu7PunZ9LzuNoPjieaGx8kdu_lde68epPaZAqWWLlchleQzE&usqp=CAU"
+            alt="Cheese Burger"
+          />
+          <h3>Cheese Burger</h3>
+          <p>⭐️⭐️⭐️⭐️⭐️</p>
+          <p>Price ₹300</p>
+          <br />
+        </div>
+
+        <!-- Item 3 -->
+        <div class="item-card">
+          <img
+            src="https://recipe30.com/wp-content/uploads/2023/03/chicken-Biryani.jpg"
+            alt="Biryani"
+          />
+          <h3>Spicy Hyderabadi Biryani</h3>
+          <p>⭐️⭐️⭐️⭐️☆</p>
+          <p>Price ₹350</p>
+          <br />
+        </div>
+
+        <!-- Item 4 -->
+        <div class="item-card">
+          <img
+            src="https://pipingpotcurry.com/wp-content/uploads/2020/12/how-to-make-dosa-crispy-PipingPotCurry.jpg"
+            alt="Masala Dosa"
+          />
+          <h3>Masala Dosa</h3>
+          <p>⭐️⭐️⭐️⭐️☆</p>
+          <p>Price ₹100</p>
+          <br />
+        </div>
+
+        <!-- Item 5 -->
+        <div class="item-card">
+          <img
+            src="https://inemai.com/wp-content/uploads/2019/02/idly.jpg"
+            alt="Soft Idly"
+          />
+          <h3>Soft Idly</h3>
+          <p>⭐️⭐️⭐️⭐️⭐️</p>
+          <p>Price ₹100</p>
+          <br />
+        </div>
+
+        <!-- Item 6 -->
+        <div class="item-card">
+          <img
+            src="https://thespiceadventuress.com/wp-content/uploads/2023/03/kaju-jhinga-square.jpg"
+            alt="Prawns Fry"
+          />
+          <h3>Spicy Prawns Fry</h3>
+          <p>⭐️⭐️⭐️⭐️☆</p>
+          <p>Price ₹350</p>
+          <br />
+        </div>
+        <!-- Item 7 -->
+        <div class="item-card">
+          <img
+            src="https://cdn.sanity.io/images/kbqq3e0r/production/8cab9a549a5bc09e4bcc391632d8640d495f4bd3-1200x667.png?w=3840&q=100"
+            alt="Prawns Fry"
+          />
+          <h3>Spicy KFC</h3>
+          <p>⭐️⭐️⭐️⭐️☆</p>
+          <p>Price ₹550</p>
+          <br />
+        </div>
+
+        <!-- Item 8 -->
+        <div class="item-card">
+          <img
+            src="https://spicecravings.com/wp-content/uploads/2020/08/Tandoori-Chicken-Square.jpg"
+            alt="Prawns Fry"
+          />
+          <h3>Chicken Leg Pieces</h3>
+          <p>⭐️⭐️⭐️☆☆</p>
+          <p>Price ₹450</p>
+          <br />
+        </div>
+      </div>
+    </section>
+
+    <!--  Desserts Section  --------------------------------------------------------------------------------------------------------->
+
+    <section class="dishes-section" id="desserts">
+      <h2>Delicious Desserts</h2>
+      <div class="dishes-grid">
+        <!-- Dessert 1 -->
+        <div class="dish-card">
+          <img
+            src="https://api.floraindia.com/upload/x8i2a54tpp1754035623750.webp"
+            alt="Chocolate cake"
+          />
+          <h3>🍫 Chocolate Cake</h3>
+          <p>Homemade Chocolate Cake</p>
+          <span>⭐ 4.5</span>
+        </div>
+
+        <!-- Dessert 2 -->
+        <div class="dish-card">
+          <img
+            src="https://www.recipetineats.com/tachyon/2024/09/No-bake-cheesecake_8.jpg"
+            alt="Cheese Cake"
+          />
+          <h3>🥞Cheese Cake</h3>
+          <p>Homemade Cheese Cake</p>
+          <span>⭐ 4.4</span>
+        </div>
+
+        <!-- Dessert 3 -->
+        <div class="dish-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShGvV_1zfnQCiMnjXk7by4zrlZKJQw1yvBIg&s"
+            alt="Apple Pie"
+          />
+          <h3>🍕Apple Pie</h3>
+          <p>Tasty Apple Pie</p>
+          <span>⭐ 4.0</span>
+        </div>
+
+        <!-- Dessert 4 -->
+        <div class="dish-card">
+          <img
+            src="https://handletheheat.com/wp-content/uploads/2013/04/red-velvet-cake-recipe-SQUARE.jpg"
+            alt="Red Velvet Cake"
+          />
+          <h3>🍰 Red Velvet Cake</h3>
+          <p>Delicious Red Velvet Cake</p>
+          <span>⭐ 4.2</span>
+        </div>
+
+        <!-- Dessert 5 -->
+        <div class="dish-card">
+          <img
+            src="https://sugargeekshow.com/wp-content/uploads/2020/10/baked_donut_recipe_featured.jpg"
+            alt="Do Nuts"
+          />
+          <h3>🍩 Do Nuts</h3>
+          <p>Delicious Do Nuts</p>
+          <span>⭐ 4.2</span>
+        </div>
+        <!-- Dessert 6 -->
+        <div class="dish-card">
+          <img
+            src="https://www.kingarthurbaking.com/sites/default/files/2023-03/Tiramisu_1426.jpg"
+            alt="Tiramisu"
+          />
+          <h3>🥞Tiramisu</h3>
+          <p>Sweet Tiramisu</p>
+          <span>⭐ 4.0</span>
+        </div>
+
+        <!-- Dessert 7 -->
+        <div class="dish-card">
+          <img
+            src="https://www.kyleecooks.com/wp-content/uploads/2020/08/Brownie-Waffles-35.jpg"
+            alt="Waffles with Ice Cream"
+          />
+          <h3>🍧Waffles with Ice Cream</h3>
+          <p>Delicious Waffles with Ice Cream</p>
+          <span>⭐ 4.0</span>
+        </div>
+
+        <!-- Dessert 8 -->
+        <div class="dish-card">
+          <img
+            src="https://www.allrecipes.com/thmb/i9KCEbxUGQ1Sa4F7Gts7SGBOpoM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/157877-vanilla-cupcakes-ddmfs-4X3-0397-59653731be1d4769969698e427d7f5bc.jpg"
+            alt="Do Nuts"
+          />
+          <h3>🍮Cupcakes</h3>
+          <p>Delicious Cupcakes</p>
+          <span>⭐ 4.2</span>
+        </div>
+      </div>
+    </section>
+    <!-- Popular Restaurant Section  --------------------------------------------------------------------------------------------------------->
+    <section class="restaurants-section" id="restaurants">
+      <h2>Restaurants in BTM, Bengaluru</h2>
+      <div class="restaurants-grid">
+        <!-- Restaurant 1 -->
+        <div class="restaurant-card">
+          <img
+            src="https://dtbtob4osa700.cloudfront.net/DineImages/04052020211327600_dprim.png"
+            alt="Pizza Hut"
+          />
+          <h3>Pizza Hut</h3>
+          <p>🍕 Italian, Fast Food</p>
+          <span>⭐ 4.2</span>
+        </div>
+
+        <!-- Restaurant 2 -->
+        <div class="restaurant-card">
+          <img
+            src="https://franchisealpha.com/wp-content/uploads/2018/09/burgerkingsingapore.jpg.webp"
+            alt="Burger King"
+          />
+          <h3>Burger King</h3>
+          <p>🍔 Fast Food</p>
+          <span>⭐ 4.0</span>
+        </div>
+
+        <!-- Restaurant 3 -->
+        <div class="restaurant-card">
+          <img
+            src="https://www.paradisefoodcourt.in/images/gallery/restaurants/Bengaluru/8.jpg"
+            alt="Star Biryani"
+          />
+          <h3>Star Biryani</h3>
+          <p>🍛 Indian, North Indian</p>
+          <span>⭐ 4.3</span>
+        </div>
+
+        <!-- Restaurant 4 -->
+        <div class="restaurant-card">
+          <img
+            src="https://content.jdmagicbox.com/comp/jaipur/k4/0141px141.x141.181128155141.r7k4/catalogue/sagar-ratna-c-scheme-jaipur-restaurants-0ffqtvob7c.jpg"
+            alt="Sagar Ratna"
+          />
+          <h3>Sagar Ratna</h3>
+          <p>🥘 South Indian, Dosa</p>
+          <span>⭐ 4.1</span>
+        </div>
+
+        <!-- Restaurant 5 -->
+        <div class="restaurant-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdVUrHLJPU6_G6LjQCCBm1mHRVnfv7aBpKqA&s"
+            alt="Chai Point"
+          />
+          <h3>Chai Point</h3>
+          <p>☕ Tea, Snacks</p>
+          <span>⭐ 4.4</span>
+        </div>
+
+        <!-- Restaurant 6 -->
+        <div class="restaurant-card">
+          <img
+            src="https://b.zmtcdn.com/data/pictures/8/18561398/c292dd1d6e2fdd416b7056de4df11b3b.jpg"
+            alt="Absolute Barbecue"
+          />
+          <h3>Absolute Barbecue</h3>
+          <p>🍖 North Indian, Barbecue</p>
+          <span>⭐ 4.5</span>
+        </div>
+
+        <!-- Restaurant 7 -->
+        <div class="restaurant-card">
+          <img
+            src="https://www.wdaspaces.com/static/c20acee00ee567df9ef80d2b804af8bb/155f2/the-fatty-bao-primary.jpg"
+            alt="The Fatty Bao"
+          />
+          <h3>The Fatty Bao</h3>
+          <p>🍜 Asian, Pan-Asian</p>
+          <span>⭐ 4.3</span>
+        </div>
+
+        <!-- Restaurant 8 -->
+        <div class="restaurant-card">
+          <img
+            src="https://b.zmtcdn.com/data/pictures/9/18631839/048ffe65f5e8457915ffd7a0976558ce.jpg"
+            alt="Truffles"
+          />
+          <h3>Truffles</h3>
+          <p>🍔 Fast Food, Burgers</p>
+          <span>⭐ 4.2</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Dishes Section  --------------------------------------------------------------------------------------------------------->
+
+    <section class="dishes-section">
+      <h2>Popular Dishes in Bengaluru</h2>
+      <div class="dishes-grid">
+        <!-- Dish 1 -->
+        <div class="dish-card">
+          <img
+            src="https://recipe30.com/wp-content/uploads/2023/03/chicken-Biryani.jpg"
+            alt="Hyderabadi Biryani"
+          />
+          <h3>Hyderabadi Biryani</h3>
+          <p>🍛 Indian, Spicy</p>
+          <span>⭐ 4.5</span>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="dish-card">
+          <img
+            src="https://pipingpotcurry.com/wp-content/uploads/2020/12/how-to-make-dosa-crispy-PipingPotCurry.jpg"
+            alt="Masala Dosa"
+          />
+          <h3>Masala Dosa</h3>
+          <p>🥘 South Indian</p>
+          <span>⭐ 4.4</span>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="dish-card">
+          <img
+            src="https://inemai.com/wp-content/uploads/2019/02/idly.jpg"
+            alt="Soft Idly"
+          />
+          <h3>Soft Idly</h3>
+          <p>🥣 South Indian</p>
+          <span>⭐ 4.3</span>
+        </div>
+
+        <!-- Dish 4 -->
+        <div class="dish-card">
+          <img
+            src="https://www.simplyrecipes.com/thmb/KRw_r32s4gQeOX-d07NWY1OlOFk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Simply-Recipes-Homemade-Pizza-Dough-Lead-Shot-1c-c2b1885d27d4481c9cfe6f6286a64342.jpg"
+            alt="Pizza"
+          />
+          <h3>Delicious Pizza</h3>
+          <p>🍕 Italian</p>
+          <span>⭐ 4.2</span>
+        </div>
+
+        <!-- Dish 5 -->
+        <div class="dish-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1d_GL2C5tE1UWerwP7pRdu7PunZ9LzuNoPjieaGx8kdu_lde68epPaZAqWWLlchleQzE&usqp=CAU"
+            alt="Cheese Burger"
+          />
+          <h3>Cheese Burger</h3>
+          <p>🍔 Fast Food</p>
+          <span>⭐ 4.1</span>
+        </div>
+
+        <!-- Dish 6 -->
+        <div class="dish-card">
+          <img
+            src="https://thespiceadventuress.com/wp-content/uploads/2023/03/kaju-jhinga-square.jpg"
+            alt="Spicy Prawns Fry"
+          />
+          <h3>Spicy Prawns Fry</h3>
+          <p>🍤 Seafood</p>
+          <span>⭐ 4.5</span>
+        </div>
+
+        <!-- Dish 7 -->
+        <div class="dish-card">
+          <img
+            src="https://www.secondrecipe.com/wp-content/uploads/2021/08/roti-paneer-butter-masala.jpg"
+            alt="Paneer Butter Masala"
+          />
+          <h3>Paneer Butter Masala</h3>
+          <p>🥘 North Indian</p>
+          <span>⭐ 4.4</span>
+        </div>
+
+        <!-- Dish 8 -->
+        <div class="dish-card">
+          <img
+            src="https://www.krumpli.co.uk/wp-content/uploads/2024/11/Chicken-Tikka-Kebab-Skewers-2-1600-720x405.jpg"
+            alt="Chicken Tikka"
+          />
+          <h3>Chicken Tikka</h3>
+          <p>🍗 North Indian, BBQ</p>
+          <span>⭐ 4.3</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------- OFFERS SECTION -------- ------------------------------------------------>
+    <section class="offers-section" id="offers">
+      <h2>🔥 Special Offers 🔥</h2>
+      <p>Grab your favorite meals at exclusive discounts!</p>
+
+      <div class="offers-container">
+        <div class="offer-card">
+          <img
+            src="https://www.shutterstock.com/shutterstock/videos/3655687183/thumb/1.jpg?ip=x480"
+            alt="Pizza Offer"
+          />
+          <h3>🍕50% Off on Pizzas</h3>
+          <p>
+            Enjoy cheesy goodness with half price on all medium and large
+            pizzas.
+          </p>
+        </div>
+
+        <div class="offer-card">
+          <img
+            src="https://i.pinimg.com/736x/9f/8d/01/9f8d015b7b66bb23a6692f1f765c77e7.jpg"
+            alt="Burger Combo"
+          />
+          <h3>Buy 1 Get 1 Free Burger</h3>
+          <p>Get a free burger on every combo meal — limited time offer!</p>
+        </div>
+
+        <div class="offer-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz6ucEBqOlydaLuklVekQ4dAeDmChoDa5Lyg&s"
+            alt="Biryani Deal"
+          />
+          <h3>Flat ₹100 Off on Biryani</h3>
+          <p>Delicious biryani at a special price. Order now and save!</p>
+        </div>
+      </div>
+
+      <div class="referral-section">
+        <h2>Share & Earn</h2>
+        <p>Invite your friends and get discounts on your next order.</p>
+        <div class="referral-box">
+          <input type="text" value="FOODIE100" readonly />
+          <div class="referral-note">
+            Use this referral code while ordering.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer ---------------------------------- -->
+    <footer class="footer-section">
+      <div class="footer-container">
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#fooditems">Menu</a></li>
+            <li><a href="#desserts">Desserts</a></li>
+            <li><a href="#restaurants">Restaurants</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-column">
+          <h3>Support</h3>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-column">
+          <h3>Contact Info</h3>
+          <ul>
+            <li>📞 +91 98765 43210</li>
+            <li>✉️ contact@foodieapp.com</li>
+            <li>📍 BTM Layout, Bengaluru, Karnataka</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Foodie Rover. All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
